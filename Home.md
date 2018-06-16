@@ -3,4 +3,11 @@
 **You've joined us at an interesting time. This project is very new. You're welcome to check back in later, or give us a hand!**
 
 # What is kolba?
-From start to finish, the web application development process can be complicated and time consuming. Once the idea has locked itself into your mind, the next step is logically is to determine the proper tools for the job. You begin looking into webservers, or maybe you already have one in mind that you prefer, such as [lighttpd](https://www.lighttpd.net/). Once that is done, you may have an idea already of the framework you'll be using. If the application is large, you have several options. You may have used [Ruby on Rails](https://rubyonrails.org/), or [Django](https://www.djangoproject.com/). Those are fine options. 
+
+From start to finish, the web application development process can be complicated and time consuming. Once the idea has locked itself into your mind, the next step is logically is to determine the proper tools for the job. You begin looking into webservers, or maybe you already have one in mind that you prefer, such as [lighttpd](https://www.lighttpd.net/).
+
+Once that is done, you may have an idea already of the framework you'll be using. If the application is large, you have several options. You may have used [Ruby on Rails](https://rubyonrails.org/), or [Django](https://www.djangoproject.com/). Those are fine options.
+
+Alternatively, your idea may be require significantly less than what is provided by those frameworks by default. You can hack away at your configuration or you could use a micro web framework, such as [Slim](https://www.slimframework.com/) or [Flask](http://flask.pocoo.org/).
+
+All of these options are great! However the key element missing in all of the most popular frameworks is one that has frustrated you for many moons. The thing missing is that you love [Lua](https://lua.org)! You may have written a few indie games using [LÖVE](http://love2d.org/) or even scaled a RESTful API to handle hundreds of requests a second with [nginx](https://www.nginx.com/) and [Open Resty](https://openresty.org). That's great! I'd like to introduce an alternative that require would less time and effort to develop and deploy. A framework for minimalists, you could say.
