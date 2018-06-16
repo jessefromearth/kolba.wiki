@@ -11,3 +11,7 @@ Once that is done, you may have an idea already of the framework you'll be using
 Alternatively, your idea may be require significantly less than what is provided by those frameworks by default. You can hack away at your configuration or you could use a micro web framework, such as [Slim](https://www.slimframework.com/) or [Flask](http://flask.pocoo.org/).
 
 All of these options are great! However the key element missing in all of the most popular frameworks is one that has frustrated you for many moons. The thing missing is that you love [Lua](https://lua.org)! You may have written a few indie games using [LÖVE](http://love2d.org/) or even scaled a RESTful API to handle hundreds of requests a second with [nginx](https://www.nginx.com/) and [Open Resty](https://openresty.org). That's great! I'd like to introduce an alternative that require would less time and effort to develop and deploy. A framework for minimalists, you could say.
+
+Introducing **kolba**. It's designed to be fast, lightweight, easy to use, simple to deploy and fun! I hope that in the coming months we can deliver on these goals effectively, and I look forward to seeing the growth of this project and its community. Check out the rest of this wiki, read our suggested materials, pull the project, fork it, send some pull requests and help us create content that lessens the learning curve of development with this framework.
+
+Also, feel free to join us on #kolba (freenode).
